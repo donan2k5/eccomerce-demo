@@ -1,0 +1,27 @@
+# Build outputs
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio / user-local files
+.vs/
+*.user
+*.rsuser
+*.suo
+
+# Local environment and secrets
+.env
+.env.local
+.env.development
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+.env.*
+secrets.json
+
+# Logs and temp files
+logs/
+*.log
+*.tmp
+*.temp
+
+!.env.example
